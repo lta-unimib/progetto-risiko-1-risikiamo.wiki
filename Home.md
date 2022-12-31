@@ -6,3 +6,5 @@
 - Davide
 - Paolo
 - Fracesco
+
+[Installing](https://github.com/lta-unimib/progetto-risiko-1-risikiamo/wiki/Installing)

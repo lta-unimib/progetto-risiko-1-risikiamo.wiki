@@ -12,16 +12,20 @@ Riporto di seguito il contenuto delle riunioni più importati più importati
 - TODO
 
 ###  Sprint1 Review
+- Rebase + Squash per ridurre commit sporche
+- TODO
 
 ### Sprint2
 - TODO
 
 ###  Sprint2 Review
+- TODO
 
 ### Sprint3 
 - TODO
 
 ###  Sprint3 Review
+- TODO
 
 ## Git Use
 

@@ -1,14 +1,17 @@
 # Progetto DRisk 
-### Università degli studi Milano Bicocca
+## Università degli studi Milano Bicocca
+- Anno 2022/23
+- Corso : Ingegneria Del Software (Dipartimento di Informatica U14)
+- Docenti Prof. Riganelli e Prof. Archelli
 
-# Membri
+## Membri
 
-- Mauro Zorzin 866001
+- Mauro Zorzin 866001 @MauroZorzin
 - Davide Mauri 856746
 - Palmerini Paolo 841784
 - Francesco Ambrogio Marinoni 869276
 
-# Pages
+## Pages
 
 - [Installing](https://github.com/lta-unimib/progetto-risiko-1-risikiamo/wiki/Installing)
 - [Organizational Flow](https://github.com/lta-unimib/progetto-risiko-1-risikiamo/wiki/Organizational-Flow)

@@ -3,6 +3,9 @@
 ## Agile Method : SCRUM
 Utilizziamo una versione in miniatura del tradizionale SCRUM
 
+-[BackLog](https://github.com/orgs/lta-unimib/projects/1/views/1)
+
+
 Riporto di seguito il contenuto delle riunioni più importati più importati
 
 ### Pianificazione

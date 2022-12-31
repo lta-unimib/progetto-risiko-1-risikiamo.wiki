@@ -11,4 +11,5 @@
 # Pages
 
 - [Installing](https://github.com/lta-unimib/progetto-risiko-1-risikiamo/wiki/Installing)
-- [w](https://github.com/lta-unimib/progetto-risiko-1-risikiamo/wiki/Installing)
+- [Organizational Flow](https://github.com/lta-unimib/progetto-risiko-1-risikiamo/wiki/Organizational-Flow)
+- [Tech Stack](https://github.com/lta-unimib/progetto-risiko-1-risikiamo/wiki/Tech -Stack)

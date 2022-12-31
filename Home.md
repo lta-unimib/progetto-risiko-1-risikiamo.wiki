@@ -1,1 +1,8 @@
-Welcome to the progetto-risiko-1-risikiamo wiki!
+# Progetto DRisk 
+### Università degli studi Milano Bicocca
+
+#### Membri:
+- Mauro Zorzin 866001
+- Davide
+- Paolo
+- Fracesco

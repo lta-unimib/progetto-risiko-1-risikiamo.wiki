@@ -6,7 +6,7 @@
 
 ## Membri
 
-- Mauro Zorzin 866001 @MauroZorzin
+- [Mauro Zorzin 866001](https://github.com/MauroZorzin)
 - Davide Mauri 856746
 - Palmerini Paolo 841784
 - Francesco Ambrogio Marinoni 869276

@@ -1,4 +1,4 @@
-#Sviluppo e testing è stato svolto su Visual Studio Code
+# Sviluppo e testing è stato svolto su Visual Studio Code
 
 # Installing
 ## SetUp

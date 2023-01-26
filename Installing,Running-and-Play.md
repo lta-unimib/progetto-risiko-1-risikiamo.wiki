@@ -8,6 +8,8 @@
 - Entrare nella cartella del frontend fino al path: ..\progetto-risiko-1-risikiamo\frontend\progetto-risiko-risikiamo-frontend
 - Utilizzare il comando npm install da console
 
+(PS: per maggiori informazioni visitare )
+
 ## Testing:
 -se si volesse eventualmente attuare del testing basterà attivare per il BackEnd il comando:
 mvn clean jacoco:prepare-agent install jacoco:report

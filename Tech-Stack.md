@@ -10,7 +10,6 @@
 
 - Junit Jupiter (Nativo spring)
 - Jacoco 0.8.8
-- Postman
 
 ## FrontEnd
 

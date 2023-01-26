@@ -16,3 +16,6 @@
 - [Installing,Running And Play](https://github.com/lta-unimib/progetto-risiko-1-risikiamo/wiki/Installing,Running-and-Play)
 - [Organizational Flow](https://github.com/lta-unimib/progetto-risiko-1-risikiamo/wiki/Organizational-Flow)
 - [Tech Stack](https://github.com/lta-unimib/progetto-risiko-1-risikiamo/wiki/Tech-Stack)
+
+## BackLog
+- [BackLog](https://github.com/orgs/lta-unimib/projects/1/views/1)

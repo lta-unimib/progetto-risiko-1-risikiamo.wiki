@@ -7,9 +7,9 @@
 ## Membri
 
 - [Mauro Zorzin 866001](https://github.com/MauroZorzin)
-- Davide Mauri 856746
-- Palmerini Paolo 841784
-- Francesco Ambrogio Marinoni 869276
+- [Davide Mauri 856746](https://github.com/Dadivargas)
+- [Palmerini Paolo 841784](https://github.com/PmP-source)
+- [Francesco Ambrogio Marinoni 869276](https://github.com/fraking00)
 
 ## Pages
 

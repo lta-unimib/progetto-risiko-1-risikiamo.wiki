@@ -25,6 +25,8 @@ npx jest --coverage
 - Lanciare dunque il FrontEnd dalla cartella: ..\progetto-risiko-1-risikiamo\frontend\progetto-risiko-risikiamo-frontend
 - Usare da console il comando: npm run serve
 (PS: per usare sia FrontEnd che BackEnd serviranno 2 console una per ciascuno e il tutto si troverà alla porta http://localhost:8080 del vostro browser scelto)
+- Assicurarsi che i Pop-Up siano attivi sul browser, il sistema è stato testato su Windows 10 & Mac Monterey con Firefox, Chrome & Brave
+
 
 ## Come Creare e Partecipare ad una partita:
 - Dopo aver fatto accesso alla porta 8080 del localhost

@@ -29,7 +29,7 @@ npx jest --coverage
 ## Come Creare e Partecipare ad una partita:
 - Dopo aver fatto accesso alla porta 8080 del localhost
 ### creare partita:
-- Premere sul tasto "scegli file" e selezionare la mappa in formato json che si preferisce(le mappe preimpostate sono HardMap.json o EasyMap.json)
+- Premere sul tasto "scegli file" e selezionare la mappa in formato json che si preferisce(le mappe preimpostate sono HardMap.json o EasyMap.json in ..\progetto-risiko-1-risikiamo\frontend\progetto-risiko-risikiamo-frontend\src\assets)
 - Scrivere lo username del proprio giocatore
 - Scegliere il colore
 - Premere il tasto "Crea Partita"
